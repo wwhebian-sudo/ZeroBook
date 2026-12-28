@@ -1,0 +1,40 @@
+{
+  "package_name": "zerobook",
+  "app_name": "ZeroBook",
+  "bin_name": "zerobook",
+  "version": "1.0.0",
+  "store": {
+    "summary": "Fast pocket e-book & comic reader for CardputerZero (20+ formats, CJK typography, LAN upload)",
+    "description": "ZeroBook is a lightweight, native Go framebuffer e-book and comic reader built specifically for the M5Stack CardputerZero (320x170 LCD + 46-key matrix keyboard).\n\nHighlights:\n- Blazing fast & low RAM (~13 MB RSS) using mmap CJK fonts and disk-cached pagination.\n- 20+ formats supported: TXT/MD/RST/LOG (UTF-8/GBK/GB18030 auto-detect), EPUB (covers & inline images), MOBI/AZW/AZW3/PRC (PalmDOC), FB2/FB2.ZIP, PDF (via pdftotext), DOCX, RTF, HTML, and comic archives (CBZ/ZIP/CBR/RAR/7Z with next-page prefetch).\n- Default 14px Noto Sans CJK dark night theme with live-preview Theme Picker (4 themes), 12/14/16px font sizes, Sans/Serif toggle, and optional crisp 1-bit pixel mode.\n- Chinese punctuation line-start/end rules, bookmarks, TOC chapters, % jump (G), full-text search (/), backlight brightness control (L), auto-scroll, and built-in LAN drag-and-drop book uploader (U).\n- Tailored to CardputerZero's official F/X/Z/C navigation keys plus Fn-layer arrows.",
+    "categories": ["Creative & Office", "Media"],
+    "license": "MIT",
+    "share_code": "ZBK1",
+    "source_repo": "https://github.com/wwhebian-sudo/ZeroBook",
+    "permissions": {
+      "camera": false,
+      "microphone": false,
+      "imu": false,
+      "network": true,
+      "additional_hardware": false,
+      "background_service": false,
+      "external_display": false
+    },
+    "locales": {
+      "en": {
+        "title": "ZeroBook",
+        "summary": "Fast pocket e-book & comic reader (20+ formats, CJK typography, LAN upload)"
+      },
+      "zh-CN": {
+        "title": "ZeroBook 口袋阅读",
+        "summary": "轻量高速口袋电子书与漫画阅读器（支持 20+ 格式、中文排版、局域网传书）"
+      }
+    },
+    "screenshots": [
+      "screenshots/01_reader_dark.png",
+      "screenshots/02_shelf.png",
+      "screenshots/03_themes.png",
+      "screenshots/04_upload.png"
+    ],
+    "icon": "assets/zerobook.png"
+  }
+}

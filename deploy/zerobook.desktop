@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=ZeroBook
+Comment=口袋电子书与漫画阅读器（20+格式、中文排版、局域网传书）
+Exec=/usr/share/APPLaunch/apps/zerobook/run.sh
+Terminal=false
+Icon=share/images/zerobook.png
+Categories=Office;Utility;
+StartupNotify=false

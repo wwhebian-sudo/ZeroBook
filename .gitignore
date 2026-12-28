@@ -1,0 +1,9 @@
+# Built binaries & release artifacts
+zerobook
+zerobook.new
+*.deb
+dist/
+build/
+tmp/
+.DS_Store
+Thumbs.db

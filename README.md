@@ -1,3 +1,15 @@
+<!-- en-overview-added -->
+> **English Overview** · *Full Chinese documentation is preserved below.*
+
+# ZeroBook
+
+Fast pocket e-book & comic reader for **M5Stack CardputerZero** supporting 20+ formats, CJK typography, and LAN upload.
+
+- **Hardware / Platform**: M5Stack CardputerZero (ARM64 Linux, 320×170)
+- **Author**: [Hebian (`wwhebian-sudo`)](https://github.com/wwhebian-sudo)
+
+---
+
 # ZeroBook 口袋阅读
 
 专为 **M5Stack CardputerZero**（`320×170` 屏幕 + 46 键实体键盘）打造的极简、高速、低内存口袋电子书与漫画阅读器。
